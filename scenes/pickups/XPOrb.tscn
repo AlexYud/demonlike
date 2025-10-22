@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://hlubjxdsa77q"]
+
+[ext_resource type="Script" uid="uid://bfrjbcw2di5wn" path="res://scripts/xp_orb.gd" id="1_wamto"]
+[ext_resource type="Texture2D" uid="uid://chn8v5708gcb4" path="res://assets/638393325897179975.png" id="1_wuyi2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3vqch"]
+
+[node name="XpOrb" type="Area2D"]
+script = ExtResource("1_wamto")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_wuyi2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_3vqch")

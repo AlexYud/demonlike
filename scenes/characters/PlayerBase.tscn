@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://8wcrtbx4uych"]
+
+[ext_resource type="Script" uid="uid://fyite1j7sjh7" path="res://scripts/player_base.gd" id="1_aywmw"]
+[ext_resource type="Texture2D" uid="uid://bv5b7g1c6xgqs" path="res://assets/edf46191d819ff98e8a19c1dd09c9f48.png" id="1_hsejw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hsejw"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aywmw"]
+radius = 24.0
+
+[node name="PlayerBase" type="CharacterBody2D"]
+script = ExtResource("1_aywmw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_hsejw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_hsejw")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="AttackTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="PickupArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea"]
+shape = SubResource("CircleShape2D_aywmw")

@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmej00gt2o7su"]
+
+[ext_resource type="PackedScene" uid="uid://8wcrtbx4uych" path="res://scenes/characters/PlayerBase.tscn" id="1_c8ius"]
+[ext_resource type="Script" uid="uid://cn6ewccsh1w5y" path="res://scripts/knight.gd" id="2_foml7"]
+
+[node name="PlayerBase" instance=ExtResource("1_c8ius")]
+script = ExtResource("2_foml7")
